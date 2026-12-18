@@ -33,12 +33,5 @@
     "status": "todo",
     "createdAt": "2026-12-17T12:00:00.000Z",
     "updatedAt": "2026-12-17T12:00:00.000Z"
-  },
-  {
-    "id": "e77e49f8-3670-40fb-aab8-d8bf8dc51613",
-    "title": "Check POST in Postman",
-    "status": "todo",
-    "createdAt": "2026-12-17T18:29:36.925Z",
-    "updatedAt": "2026-12-17T18:29:36.925Z"
   }
 ]

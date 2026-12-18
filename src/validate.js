@@ -7,14 +7,16 @@ function isDate(value) {
     return new Date(midnight).toJSON() === midnight;
 }
 
-function validateTask({ title, status, description, dueDate }) {
+function validateTask({ title, status, description, dueDate }, { partial = false } = {}) {
     const errors = [];
 
-    if (typeof title !== 'string' || title.length < 1 || title.length > 100) {
+    if ((!partial || title !== undefined) &&
+        (typeof title !== 'string' || title.length < 1 || title.length > 100)) {
         errors.push('title must be a string from 1 to 100 characters');
     }
 
-    if (!['todo', 'in-progress', 'done'].includes(status)) {
+    if ((!partial || status !== undefined) &&
+        !['todo', 'in-progress', 'done'].includes(status)) {
         errors.push('status must be one of: todo, in-progress, done');
     }
 
